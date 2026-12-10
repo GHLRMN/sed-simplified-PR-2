@@ -14,3 +14,6 @@ $(TARGET): $(OBJECTS)
 
 clean:
 	rm -f $(TARGET) $(OBJECTS)
+
+test: $(TARGET)
+	sh tests.sh
